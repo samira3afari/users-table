@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>لیست کاربران</title>
+    <link rel="stylesheet" href="users-style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>👥 لیست کاربران</h1>
+        <input type="text" id="search-input" placeholder="جستجوی نام کاربر..." style="padding: 10px; width: 100%; margin-bottom: 20px; border-radius: 8px; border: 1px solid #ccc; font-family: Tahoma;">
+        
+        <button id="load-btn">بارگذاری کاربران</button>
+        
+        <div id="loading">در حال دریافت اطلاعات...</div>
+
+        <table id="users-table" style="display: none;">
+            <thead>
+                <tr>
+                    <th>نام</th>
+                    <th>ایمیل</th>
+                    <th>شهر</th>
+                    <th>شرکت</th>
+                </tr>
+            </thead>
+            <tbody id="table-body">
+                <!-- داده‌ها اینجا اضافه می‌شن -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="users-app.js"></script>
+</body>
+</html>
